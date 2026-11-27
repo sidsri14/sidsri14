@@ -59,7 +59,7 @@ A Rust proxy for OpenAI-compatible LLM APIs with exact caching, optional semanti
 ### [DriftGuard](https://github.com/sidsri14/driftguard)
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-DriftGuard%20CI%20Guard-blue?logo=github&style=flat-square)](https://github.com/marketplace/actions/driftguard-ci-guard)
 
-A local-first CI evaluation engine and GitHub Action (`uses: sidsri14/driftguard@v1`). It catches missing environment variables, schema drift, and broken LLM output contracts before merge using Git-diff scoped AST scanning and strict JSON Schema validation. Live on GitHub Marketplace and dogfooded across 6 production repositories.
+A local-first CI evaluation engine and GitHub Action (`uses: sidsri14/driftguard@v1`). It catches missing environment variables, schema drift, and broken LLM output contracts before merge using Git-diff scoped AST scanning and strict JSON Schema validation. Live on GitHub Marketplace and dogfooded across 6 owned repositories. No production-outage or audit experience is claimed.
 
 ### [Tempo Z-Spend](https://github.com/sidsri14/tempo-zspend)
 
