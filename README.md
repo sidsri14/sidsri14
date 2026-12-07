@@ -1,11 +1,8 @@
 # Siddharth Srivastava (`@sidsri14`)
 
-Independent software developer based in Lucknow, India. I work on AI-assisted
-Rust and TypeScript projects and contribute focused fixes upstream. The projects
-below are personal projects and prototypes, not employment or production client
-experience.
+Software developer based in Lucknow, India, focused on Rust and Python/TypeScript backend systems, developer tooling, and CI/CD reliability.
 
-Available for remote, paid backend debugging and developer-tooling projects.
+[LinkedIn (`siddharth-srivastava-529a21277`)](https://www.linkedin.com/in/siddharth-srivastava-529a21277/) | [Portfolio & PR Verification](https://sidsri14.github.io/verification.html) | [StackIntercept](https://github.com/sidsri14/stack-intercept) | [Email](mailto:sidsri1502@gmail.com)
 
 [Fixed-scope offers](https://sidsri14.github.io/implementation-packages.html) | [CI Reliability Kit v1 — USD 29](https://contra.com/products/r2Kkh8UK-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline) | [LinkedIn](https://www.linkedin.com/in/siddharth-srivastava-529a21277/) | [Sample LLM Cost Audit](https://sidsri14.github.io/articles/llm-cost-latency-audit-sample.html) | [StackIntercept source](https://github.com/sidsri14/stack-intercept) | [Email](mailto:sidsri1502@gmail.com)
 
@@ -53,23 +50,39 @@ An independent TypeScript prototype exploring local/cloud routing, classificatio
 An independent PayPal API and webhook prototype with local tests.
 
 ### [StackIntercept](https://github.com/sidsri14/stack-intercept)
-
-A Rust proxy for OpenAI-compatible LLM APIs with exact caching, optional semantic caching, reactive failover, Prometheus metrics and tenant-scoped behavior. Local mock-upstream tests exercise its API and failure paths.
+Rust reverse proxy for OpenAI-compatible LLM APIs (`Axum`, `Tokio`) with bounded cancellation-independent request coalescing ([PR #1 merged](https://github.com/sidsri14/stack-intercept/pull/1)), raw tenant/auth isolation across warm caches, deterministic failover, and Prometheus metrics. Verified with `cargo test --lib` (`18/18` passing) and 8-job Linux/Windows CI.
 
 ### [DriftGuard](https://github.com/sidsri14/driftguard)
-[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-DriftGuard%20CI%20Guard-blue?logo=github&style=flat-square)](https://github.com/marketplace/actions/driftguard-ci-guard)
+Local-first CI evaluation engine and GitHub Action (`uses: sidsri14/driftguard@v1`) that catches undocumented environment variables and prompt/schema drift against JSON Schema fixtures using Git-diff scoped AST scanning.
 
 A local-first CI evaluation engine and GitHub Action (`uses: sidsri14/driftguard@v1`). It catches missing environment variables, schema drift, and broken LLM output contracts before merge using Git-diff scoped AST scanning and strict JSON Schema validation. Live on GitHub Marketplace and dogfooded across 6 owned repositories. No production-outage or audit experience is claimed.
 
-### [Tempo Z-Spend](https://github.com/sidsri14/tempo-zspend)
+### [MCPGuard](https://github.com/sidsri14/mcpguard)
+Static security linter for Model Context Protocol (MCP) client configurations and tool manifests, listed in [systempromptio/awesome-ai-agent-governance#202](https://github.com/systempromptio/awesome-ai-agent-governance/pull/202).
 
-An agent spend-control prototype exploring per-agent, per-window policies with local tests.
+## Merged Upstream Open-Source Contributions
 
-### [SolSentinel](https://github.com/sidsri14/solsentinel)
+**25 merged upstream pull requests across 21 external organizations** (**30 total merged PRs** including 5 in self-owned repositories), verified `2026-12-07` via the GitHub REST API ([browse live PRs](https://github.com/pulls?q=is%3Apr+author%3Asidsri14+is%3Amerged)).
 
-An independent static-analysis prototype for Solana programs.
+| Repository | Merged Pull Request | Scope |
+| --- | --- | --- |
+| `BerriAI/litellm` | [#50073](https://github.com/BerriAI/litellm/pull/50073) | Drop another model's signed thinking when replaying to non-Claude Bedrock Converse targets |
+| `open-telemetry/opentelemetry-python-contrib` | [#5003](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5003) | Fix losing Celery spans when `worker_max_tasks_per_child` recycles the pool child |
+| `open-telemetry/opentelemetry-python-contrib` | [#4982](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/4982) | Restore logging handlers and formatters on `uninstrument()` |
+| `open-telemetry/opentelemetry-python` | [#5545](https://github.com/open-telemetry/opentelemetry-python/pull/5545) | Bound `get_aggregated_resources` wait to per-detector timeout |
+| `nushell/nushell` | [#18976](https://github.com/nushell/nushell/pull/18976) | Propagate error stream values in `length`, `columns`, and `is-empty` |
+| `tailscale/hujson` | [#48](https://github.com/tailscale/hujson/pull/48) | Reject ambiguous Unicode line separators in comments |
+| `DataDog/guarddog` | [#827](https://github.com/DataDog/guarddog/pull/827) | Add Rust crates.io ecosystem support for supply-chain scanning |
+| `temporalio/sdk-typescript` | [#2249](https://github.com/temporalio/sdk-typescript/pull/2249) | Preserve zero-valued optional durations |
+| `grafana/gcx` | [#1066](https://github.com/grafana/gcx/pull/1066) | Let env credentials override OS keychain lookup failures |
+| `getsentry/tacos-gha` | [#319](https://github.com/getsentry/tacos-gha/pull/319) | Fix dependent slice planning when a slice is emptied |
+| `23andMe/Yamale` | [#294](https://github.com/23andMe/Yamale/pull/294) | Fix `any()` silently ignoring literal values |
+| `scalar/scalar` | [#9945](https://github.com/scalar/scalar/pull/9945) | Omit `Cookie` header when `X-Scalar-Cookie` is absent |
+| `bmatcuk/doublestar` | [#115](https://github.com/bmatcuk/doublestar/pull/115) | Fix brace alternation scanning with character classes |
+| `coder/observability` | [#83](https://github.com/coder/observability/pull/83) | Preserve unknown status when metrics are missing |
+| `mikefarah/yq` | [#2837](https://github.com/mikefarah/yq/pull/2837) | Update expected format for unrecognised extension in `format_test.go` |
 
-## Upstream Contributions
+## Technical Write-Ups
 
 **25 merged upstream pull requests / 30 total merged GitHub pull requests**, plus
 **201 passing tests across 15 owned repositories**. Additional tests await human
@@ -118,3 +131,6 @@ Selected contributions:
 - LinkedIn: [siddharth-srivastava](https://www.linkedin.com/in/siddharth-srivastava-529a21277/)
 - Arc / Codementor: [arc.dev/@sidsri929666](https://arc.dev/@sidsri929666?preview=1)
 
+- **Languages:** Rust, Python, TypeScript/JavaScript, Go, SQL
+- **Systems:** Async HTTP/SSE proxies, OpenTelemetry instrumentation, CI/CD gates, PostgreSQL, Redis, Docker, GitHub Actions
+- **Email:** `sidsri1502@gmail.com` | **LinkedIn:** [`siddharth-srivastava-529a21277`](https://www.linkedin.com/in/siddharth-srivastava-529a21277/)
