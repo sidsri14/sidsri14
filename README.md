@@ -4,17 +4,17 @@ Software developer based in Lucknow, India, focused on Rust and Python/TypeScrip
 
 [LinkedIn (`siddharth-srivastava-529a21277`)](https://www.linkedin.com/in/siddharth-srivastava-529a21277/) | [Portfolio & PR Verification](https://sidsri14.github.io/verification.html) | [StackIntercept](https://github.com/sidsri14/stack-intercept) | [Email](mailto:sidsri1502@gmail.com)
 
-[Fixed-scope offers](https://sidsri14.github.io/implementation-packages.html) | [CI Reliability Kit v1 — USD 29](https://contra.com/products/r2Kkh8UK-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline) | [LinkedIn](https://www.linkedin.com/in/siddharth-srivastava-529a21277/) | [Sample LLM Cost Audit](https://sidsri14.github.io/articles/llm-cost-latency-audit-sample.html) | [StackIntercept source](https://github.com/sidsri14/stack-intercept) | [Email](mailto:sidsri1502@gmail.com)
+[Fixed-scope offers](https://sidsri14.github.io/implementation-packages.html) | [CI Reliability Kit v1 ΓÇö USD 29](https://contra.com/products/r2Kkh8UK-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline) | [LinkedIn](https://www.linkedin.com/in/siddharth-srivastava-529a21277/) | [Sample LLM Cost Audit](https://sidsri14.github.io/articles/llm-cost-latency-audit-sample.html) | [StackIntercept source](https://github.com/sidsri14/stack-intercept) | [Email](mailto:sidsri1502@gmail.com)
 
 ## Start with a bounded paid task
 
-- **Immediate download — CI Reliability Kit v1 (USD 29):** two GitHub Actions
+- **Immediate download ΓÇö CI Reliability Kit v1 (USD 29):** two GitHub Actions
   workflow templates, a zero-dependency offer-feed verifier, two local browser
   tools, a working example feed and a setup guide. No account, telemetry or
-  network calls; MIT licensed. [Product details](https://contra.com/products/r2Kkh8UK-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline) · [Direct checkout](https://contra.com/payment-link/J4RRPBv5-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline). Advertised product, not received income.
+  network calls; MIT licensed. [Product details](https://contra.com/products/r2Kkh8UK-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline) ┬╖ [Direct checkout](https://contra.com/payment-link/J4RRPBv5-ci-reliability-kit-v1-nodetype-script-git-hub-actions-offline). Advertised product, not received income.
 - **Backend/API debugging:** one reproducible failure, a focused fix, regression
   coverage and a short handoff. [Send a scoped request by email](https://sidsri14.github.io/request-work.html).
-- **48-Hour AI Guardrail Hardening Sprint:** patch SSE boundary fragmentation, runaway tool loop burn, and split-secret leaks with zero-allocation middleware and passing CI tests ($750–$1,500). [Inquire via Email](mailto:sidsri1502@gmail.com?subject=48-Hour%20Guardrail%20Hardening%20Sprint).
+- **48-Hour AI Guardrail Hardening Sprint:** patch SSE boundary fragmentation, runaway tool loop burn, and split-secret leaks with zero-allocation middleware and passing CI tests ($750ΓÇô$1,500). [Inquire via Email](mailto:sidsri1502@gmail.com?subject=48-Hour%20Guardrail%20Hardening%20Sprint).
 - **MCP tool or server:** one agreed integration with automated tests.
   [View the existing Project Catalog service](https://www.upwork.com/services/product/development-it-one-model-context-protocol-mcp-tool-or-server-built-with-automated-tests-2116134634537475815).
 - **LLM cost & latency audit:** a bounded review of your call paths with a
@@ -31,7 +31,7 @@ and verify the changes I deliver.
 
 An independent Anchor/Token-2022 starter prototype with TypeScript examples and tests.
 
-### [Solana DEX & MCP Analytics](https://github.com/sidsri14/solana-dex-analytics) · [MCP Server](https://github.com/sidsri14/mcp-solana-analytics)
+### [Solana DEX & MCP Analytics](https://github.com/sidsri14/solana-dex-analytics) ┬╖ [MCP Server](https://github.com/sidsri14/mcp-solana-analytics)
 
 Independent Solana analytics and MCP tooling prototypes. Their repositories document the implementation and local test scope.
 
@@ -104,14 +104,15 @@ Selected contributions:
 | [nushell/nushell](https://github.com/nushell/nushell/pull/18976) | Error-stream propagation across pipeline commands |
 | [grafana/gcx](https://github.com/grafana/gcx/pull/1066) | Safer environment-credential behavior after OS keychain lookup failure |
 
-## 📚 Technical Writing & Articles
+## ≡ƒôÜ Technical Writing & Articles
 
-- [**Building Custom Royalty & Compliance Rules with Solana Token-2022 Transfer Hooks in Anchor 0.30+**](https://dev.to/sidsri14/building-custom-royalty-compliance-rules-with-solana-token-2022-transfer-hooks-in-anchor-030-1bm9) — In-depth architectural tutorial on SPL Transfer Hook CPI resolution, dynamic extra account metas, and fast deterministic testing.
-- [**Worker Kit implementation and limits**](https://github.com/sidsri14/resilient-ai-worker-kit#readme) — Notes on the mock-provider queue prototype, local verification and non-atomic budget check.
-- [**Hybrid routing experiment**](https://github.com/sidsri14/hybrid-ai-router) — Source and project notes for an independent routing prototype.
-- [**Why Async SSE Streaming Collapses Reverse Proxy Connection Pools (and How to Fix It in Rust)**](articles/why-async-sse-streaming-collapses-connection-pools.md) — Deep architectural teardown on LLM token streaming, client disconnection TCP socket leaks, and backpressure handling with Tokio & Axum.
-- [**Upstream engineering case catalog (historical snapshot)**](articles/20-merged-prs-across-18-oss-orgs.md) — Detailed catalog of root causes, fixes, and lessons from Datadog, Tailscale, Sentry, OpenTelemetry, Temporal, and Grafana. Current locked totals are 25 merged upstream PRs / 30 total merged GitHub PRs.
-- [**Silent Cache Poisoning in LLM Streaming Proxies**](https://sidsri14.github.io/articles/silent-cache-poisoning-llm-proxies.html) — How transient upstream stream truncation corrupts exact/semantic caches on HTTP 200, and how to enforce completion invariants.
+- [**Building Custom Royalty & Compliance Rules with Solana Token-2022 Transfer Hooks in Anchor 0.30+**](https://dev.to/sidsri14/building-custom-royalty-compliance-rules-with-solana-token-2022-transfer-hooks-in-anchor-030-1bm9) ΓÇö In-depth architectural tutorial on SPL Transfer Hook CPI resolution, dynamic extra account metas, and fast deterministic testing.
+- [**Worker Kit implementation and limits**](https://github.com/sidsri14/resilient-ai-worker-kit#readme) ΓÇö Notes on the mock-provider queue prototype, local verification and non-atomic budget check.
+- [**Hybrid routing experiment**](https://github.com/sidsri14/hybrid-ai-router) ΓÇö Source and project notes for an independent routing prototype.
+- [**Why Async SSE Streaming Collapses Reverse Proxy Connection Pools (and How to Fix It in Rust)**](articles/why-async-sse-streaming-collapses-connection-pools.md) ΓÇö Deep architectural teardown on LLM token streaming, client disconnection TCP socket leaks, and backpressure handling with Tokio & Axum.
+- [**Upstream engineering case catalog (historical snapshot)**](articles/20-merged-prs-across-18-oss-orgs.md) ΓÇö Detailed catalog of root causes, fixes, and lessons from Datadog, Tailscale, Sentry, OpenTelemetry, Temporal, and Grafana. Current locked totals are 25 merged upstream PRs / 30 total merged GitHub PRs.
+- [**One Node.js API Bug: From Sanitized Reproduction to Regression Test**](https://gist.github.com/sidsri14/06f41f8f408e578f184fa6c1f5c3a242) — Sample technical article: how a vanishing zero in the Temporal JS SDK became a one-operator fix with a regression test (772 words).
+- [**Silent Cache Poisoning in LLM Streaming Proxies**](https://sidsri14.github.io/articles/silent-cache-poisoning-llm-proxies.html) ΓÇö How transient upstream stream truncation corrupts exact/semantic caches on HTTP 200, and how to enforce completion invariants.
 
 [Browse current upstream pull-request states](https://github.com/pulls?q=is%3Apr+author%3Asidsri14).
 
