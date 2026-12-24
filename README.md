@@ -23,6 +23,20 @@ We agree the stack, expected behavior, acceptance criteria, price and funded
 milestones before custom work starts. AI assistance is disclosed, and I review
 and verify the changes I deliver.
 
+## Role-Focused Portfolios
+
+### [llm-eval-gate](https://github.com/sidsri14/llm-eval-gate) - LLMOps
+
+A dependency-free Python CLI for LLM evaluation regression gates: golden JSONL suites, deterministic scorers, pass-rate/cost/latency/baseline-regression gates, JSON/Markdown reports and deterministic mock or OpenAI-compatible providers. 20 local tests passing.
+
+### [model-drift-watch](https://github.com/sidsri14/model-drift-watch) - MLOps
+
+A dependency-free Python CLI for tabular feature drift monitoring with PSI, two-sample KS, categorical PSI/unseen categories, and missing-rate deltas, plus JSON/Markdown reports and CI exit gates. 16 local tests passing.
+
+### [fde-deploy-doctor](https://github.com/sidsri14/fde-deploy-doctor) - Forward Deployed Engineering
+
+A customer-site deployment preflight CLI checking environment variables (values redacted), files, HTTP/JSON health, TCP connectivity and disk headroom, and generating a handoff and rollback runbook. 17 local tests passing.
+
 ## Selected Independent Projects
 
 ### [StackIntercept](https://github.com/sidsri14/stack-intercept)
@@ -80,7 +94,7 @@ Independent Solana analytics and MCP tooling prototypes. Their repositories docu
 ## Technical Write-Ups
 
 **27 merged upstream pull requests across 21 external organizations / 33 total merged GitHub pull requests**, plus
-**201 passing tests across 15 owned repositories** ([verification log](https://sidsri14.github.io/verification.html)). Additional tests await human
+**254 passing tests across 18 owned repositories** ([verification log](https://sidsri14.github.io/verification.html)). Additional tests await human
 attestation and are not claimed publicly.
 
 ## Technical Writing & Articles
