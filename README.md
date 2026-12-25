@@ -69,7 +69,7 @@ Independent Solana analytics and MCP tooling prototypes. Their repositories docu
 
 ## Merged Upstream Open-Source Contributions
 
-**27 merged upstream pull requests across 21 external organizations** (**33 total merged PRs** including 6 in self-owned repositories), verified `2026-12-24` via the GitHub REST API ([browse live PRs](https://github.com/pulls?q=is%3Apr+author%3Asidsri14+is%3Amerged)).
+**28 merged upstream pull requests across 23 external repositories** (**32 total merged PRs** including 4 in self-owned repositories), verified `2026-12-25` via the GitHub REST API ([browse live PRs](https://github.com/pulls?q=is%3Apr+author%3Asidsri14+is%3Amerged)).
 
 | Repository | Merged Pull Request | Scope |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ Independent Solana analytics and MCP tooling prototypes. Their repositories docu
 
 ## Technical Write-Ups
 
-**27 merged upstream pull requests across 21 external organizations / 33 total merged GitHub pull requests**, plus
+**28 merged upstream pull requests across 23 external repositories / 32 total merged GitHub pull requests**, plus
 **254 passing tests across 18 owned repositories** ([verification log](https://sidsri14.github.io/verification.html)). Additional tests await human
 attestation and are not claimed publicly.
 
@@ -103,7 +103,7 @@ attestation and are not claimed publicly.
 - [**Worker Kit implementation and limits**](https://github.com/sidsri14/resilient-ai-worker-kit#readme) — Notes on the mock-provider queue prototype, local verification and non-atomic budget check.
 - [**Hybrid routing experiment**](https://github.com/sidsri14/hybrid-ai-router) — Source and project notes for an independent routing prototype.
 - [**Why Async SSE Streaming Collapses Reverse Proxy Connection Pools (and How to Fix It in Rust)**](articles/why-async-sse-streaming-collapses-connection-pools.md) — Deep architectural teardown on LLM token streaming, client disconnection TCP socket leaks, and backpressure handling with Tokio & Axum.
-- [**Upstream engineering case catalog (historical snapshot)**](articles/20-merged-prs-across-18-oss-orgs.md) — Detailed catalog of root causes, fixes, and lessons from Datadog, Tailscale, Sentry, OpenTelemetry, Temporal, and Grafana. Current verified totals are 27 merged upstream PRs / 33 total merged GitHub PRs.
+- [**Upstream engineering case catalog (historical snapshot)**](articles/20-merged-prs-across-18-oss-orgs.md) — Detailed catalog of root causes, fixes, and lessons from Datadog, Tailscale, Sentry, OpenTelemetry, Temporal, and Grafana. Current verified totals are 28 merged upstream PRs / 32 total merged GitHub PRs.
 - [**One Node.js API Bug: From Sanitized Reproduction to Regression Test**](https://gist.github.com/sidsri14/06f41f8f408e578f184fa6c1f5c3a242) — Sample technical article: how a vanishing zero in the Temporal JS SDK became a one-operator fix with a regression test (772 words).
 - [**Silent Cache Poisoning in LLM Streaming Proxies**](https://sidsri14.github.io/articles/silent-cache-poisoning-llm-proxies.html) — How transient upstream stream truncation corrupts exact/semantic caches on HTTP 200, and how to enforce completion invariants.
 
